@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Environment variables (contains API token)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files (too large for git)
+models/
+
+# IDE
+.vscode/
+.idea/
